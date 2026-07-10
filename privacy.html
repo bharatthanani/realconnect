@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — RealConnect CRM</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    :root {
+      --green: #25d366;
+      --green-dark: #128c7e;
+      --dark: #0a0f1a;
+      --dark-2: #111827;
+      --text: #d1d5db;
+      --text-heading: #f9fafb;
+      --text-muted: #9ca3af;
+      --card-bg: rgba(255,255,255,0.04);
+      --border: rgba(255,255,255,0.08);
+      --accent-bg: rgba(37,211,102,0.08);
+      --accent-border: rgba(37,211,102,0.3);
+      --warning-bg: rgba(251,191,36,0.08);
+      --warning-border: rgba(251,191,36,0.3);
+    }
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background: var(--dark);
+      color: var(--text);
+      line-height: 1.8;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--green); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* NAV */
+    nav {
+      display: flex; align-items: center; justify-content: space-between;
+      max-width: 900px; margin: 0 auto; padding: 20px 24px;
+    }
+    nav .logo { font-size: 1.15rem; font-weight: 700; color: var(--text-heading); }
+    nav .logo span { color: var(--green); }
+    nav .back { font-size: 0.875rem; color: var(--text-muted); }
+    nav .back:hover { color: var(--green); }
+
+    /* HEADER */
+    header {
+      text-align: center;
+      padding: 40px 24px 48px;
+      border-bottom: 1px solid var(--border);
+    }
+    header .badge {
+      display: inline-block;
+      background: var(--accent-bg);
+      border: 1px solid var(--accent-border);
+      color: var(--green);
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 4px 14px;
+      border-radius: 100px;
+      margin-bottom: 16px;
+      letter-spacing: 0.04em;
+    }
+    header h1 {
+      font-size: 2.25rem;
+      font-weight: 800;
+      color: var(--text-heading);
+      margin-bottom: 10px;
+    }
+    header .meta-line {
+      font-size: 0.875rem;
+      color: var(--text-muted);
+    }
+
+    /* CONTENT */
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+    h2 {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--text-heading);
+      margin: 48px 0 14px;
+      padding-top: 8px;
+    }
+    h2:first-of-type { margin-top: 0; }
+    h3 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--text-heading);
+      margin: 28px 0 10px;
+    }
+    p { margin-bottom: 14px; }
+    ul, ol { padding-left: 24px; margin-bottom: 16px; }
+    li { margin-bottom: 8px; }
+    strong { color: var(--text-heading); }
+    code {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      padding: 2px 7px;
+      border-radius: 4px;
+      font-size: 0.85em;
+      color: var(--green);
+    }
+
+    .info-box {
+      background: var(--accent-bg);
+      border-left: 4px solid var(--green);
+      padding: 16px 20px;
+      border-radius: 0 8px 8px 0;
+      margin: 20px 0;
+    }
+    .info-box p { margin-bottom: 0; color: var(--text-heading); }
+
+    .warn-box {
+      background: var(--warning-bg);
+      border-left: 4px solid #fbbf24;
+      padding: 16px 20px;
+      border-radius: 0 8px 8px 0;
+      margin: 20px 0;
+    }
+    .warn-box p { margin-bottom: 0; color: var(--text-heading); }
+
+    /* PERMISSION TABLE */
+    .perm-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+      font-size: 0.875rem;
+    }
+    .perm-table th {
+      text-align: left;
+      padding: 12px 14px;
+      background: var(--card-bg);
+      color: var(--text-heading);
+      font-weight: 600;
+      border-bottom: 1px solid var(--border);
+    }
+    .perm-table td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    .perm-table td:first-child {
+      color: var(--green);
+      font-weight: 500;
+      white-space: nowrap;
+      font-family: 'Inter', monospace;
+      font-size: 0.8125rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 32px 24px;
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border);
+    }
+    footer a { color: var(--text-muted); }
+    footer a:hover { color: var(--green); }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">Real<span>Connect</span> CRM</div>
+  <a href="https://bharatthanani.github.io/realconnect" class="back">&larr; Back to Home</a>
+</nav>
+
+<header>
+  <div class="badge">Meta App Review Compliant</div>
+  <h1>Privacy Policy</h1>
+  <p class="meta-line">Effective Date: July 11, 2026 &nbsp;&bull;&nbsp; Last Updated: July 11, 2026</p>
+</header>
+
+<div class="container">
+
+  <h2>1. Introduction</h2>
+  <p>RealConnect CRM ("we," "our," or "us") is a WhatsApp Business CRM platform that enables businesses ("Clients") to manage customer communications, campaigns, contacts, and leads through the official <strong>Meta WhatsApp Business Platform (Cloud API)</strong>.</p>
+  <p>Our platform supports <strong>WhatsApp Coexistence</strong> (simultaneous use of the WhatsApp Business App and Cloud API on the same number), <strong>Embedded Signup</strong> (Meta's official onboarding flow), <strong>Facebook/Instagram Lead Ads</strong> integration, and <strong>Meta Ads management</strong>.</p>
+  <p>This Privacy Policy describes how we collect, use, process, store, share, and protect personal data of our Clients, their end-users (consumers communicating via WhatsApp), and website visitors.</p>
+
+  <h2>2. Definitions</h2>
+  <ul>
+    <li><strong>"Client"</strong> — A business or organization using RealConnect CRM.</li>
+    <li><strong>"End-User"</strong> — A WhatsApp consumer who communicates with a Client through the WhatsApp Business Platform.</li>
+    <li><strong>"WABA"</strong> — WhatsApp Business Account, managed within Meta Business Manager.</li>
+    <li><strong>"Coexistence"</strong> — Meta's feature enabling simultaneous use of the WhatsApp Business App and Cloud API on the same phone number.</li>
+    <li><strong>"Embedded Signup"</strong> — Meta's official onboarding flow for connecting a WABA to RealConnect CRM.</li>
+    <li><strong>"Message Echoes"</strong> — Webhook-based mirroring of messages between the WhatsApp Business App and Cloud API under Coexistence.</li>
+  </ul>
+
+  <h2>3. Information We Collect</h2>
+
+  <h3>3.1 Client Account Information</h3>
+  <p>During registration: name, email address, phone number, company/business name, business address, and billing/payment details.</p>
+
+  <h3>3.2 Data Collected via Meta Permissions</h3>
+  <p>RealConnect CRM requests specific Meta permissions to deliver its features. Below is a complete list of each permission, the data it accesses, and how that data is used:</p>
+
+  <table class="perm-table">
+    <thead>
+      <tr>
+        <th>Permission</th>
+        <th>Data Accessed &amp; Purpose</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>public_profile</td>
+        <td>Accesses the Client's basic Facebook profile (name, profile picture) to identify the user during Embedded Signup and display their identity within RealConnect CRM. <strong>No profile data is shared with third parties or used for advertising.</strong></td>
+      </tr>
+      <tr>
+        <td>whatsapp_business_messaging</td>
+        <td>Enables RealConnect CRM to <strong>send and receive WhatsApp messages</strong> on behalf of Clients via the Cloud API. This includes text, media (images, videos, documents), location, and contact messages. Used for real-time inbox, broadcast campaigns, template messages, and automated replies.</td>
+      </tr>
+      <tr>
+        <td>whatsapp_business_management</td>
+        <td>Enables management of the Client's <strong>WhatsApp Business Account (WABA)</strong>, including: managing phone numbers, creating/editing/deleting message templates, subscribing to webhooks, reading WABA quality rating and messaging limits, and managing business profile settings.</td>
+      </tr>
+      <tr>
+        <td>whatsapp_business_manage_events</td>
+        <td>Enables subscription to <strong>WhatsApp Business webhook events</strong>, including: message received/sent/delivered/read status updates, Coexistence message echoes (<code>smb_message_echoes</code>), contact sync events (<code>smb_app_state_sync</code>), account quality updates, and template status changes. This is critical for real-time inbox functionality and Coexistence synchronization.</td>
+      </tr>
+      <tr>
+        <td>business_management</td>
+        <td>Enables management of the Client's <strong>Meta Business Portfolio</strong> (Business Manager) assets. Used to: list and verify business assets (WABAs, ad accounts, Pages) during Embedded Signup, manage system user access tokens, and verify business ownership for WABA connections.</td>
+      </tr>
+      <tr>
+        <td>pages_show_list</td>
+        <td>Retrieves a <strong>list of Facebook Pages</strong> the Client manages. Used during setup to let Clients select which Page to connect for Lead Ads integration and Click-to-WhatsApp (CTWA) ad campaigns. <strong>No Page content is read, modified, or published.</strong></td>
+      </tr>
+      <tr>
+        <td>pages_read_engagement</td>
+        <td>Reads <strong>Page engagement metadata</strong> (Page name, category, ID) required to associate a Facebook Page with Lead Ad forms and CTWA campaigns. Used to display Page details in the CRM dashboard. <strong>No posts, comments, or visitor data is accessed.</strong></td>
+      </tr>
+      <tr>
+        <td>pages_manage_ads</td>
+        <td>Enables management of <strong>ads linked to Facebook Pages</strong>. Used to: create and manage Click-to-WhatsApp (CTWA) ad campaigns that direct users to start a WhatsApp conversation, and connect Lead Ad forms to Pages for lead capture.</td>
+      </tr>
+      <tr>
+        <td>leads_retrieval</td>
+        <td>Enables real-time retrieval of <strong>leads submitted through Facebook/Instagram Lead Ad forms</strong> via webhooks. Lead data (name, email, phone number, and custom form fields) is captured and stored in RealConnect CRM for the Client to follow up via WhatsApp. <strong>Lead data is only used for the Client's own CRM operations and is never sold or shared.</strong></td>
+      </tr>
+      <tr>
+        <td>ads_read</td>
+        <td>Reads <strong>ad campaign data</strong> (campaign name, status, performance metrics, ad set configuration) from the Client's connected Ad Account. Used to display ad performance analytics in the CRM dashboard alongside WhatsApp engagement data.</td>
+      </tr>
+      <tr>
+        <td>ads_management</td>
+        <td>Enables <strong>creating, editing, and managing ad campaigns</strong> in the Client's Ad Account. Used specifically for: creating Click-to-WhatsApp (CTWA) campaigns, managing Lead Ad campaigns, and pausing/resuming campaigns from within the CRM. <strong>RealConnect CRM only manages campaigns the Client explicitly creates through our platform.</strong></td>
+      </tr>
+      <tr>
+        <td>Marketing API Access</td>
+        <td>Provides access to Meta's <strong>Marketing API</strong> for advanced ad campaign operations. Required for programmatic creation and management of CTWA and Lead Ad campaigns. Used in conjunction with <code>ads_management</code> and <code>pages_manage_ads</code>.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3>3.3 Coexistence-Specific Data</h3>
+  <div class="info-box">
+    <p>When a Client enables WhatsApp Coexistence through RealConnect CRM, the following additional data is processed to maintain synchronization between the WhatsApp Business App and the Cloud API.</p>
+  </div>
+  <ul>
+    <li><strong>Message Echo Data (<code>smb_message_echoes</code>):</strong> Messages sent via the WhatsApp Business App are echoed to RealConnect CRM via Meta webhooks. This includes message content, sender/recipient phone numbers, timestamps, and media attachments.</li>
+    <li><strong>Contact Sync Data (<code>smb_app_state_sync</code>):</strong> Contact information from the WhatsApp Business App (phone numbers, contact names) is synced to the CRM.</li>
+    <li><strong>Coexistence Status:</strong> Connection state, onboarding status, and phone number registration mode.</li>
+  </ul>
+  <p>We do <strong>not</strong> access or import historical chat data from the WhatsApp Business App. Synchronization begins only from the moment Coexistence is enabled.</p>
+
+  <h3>3.4 Embedded Signup Data</h3>
+  <p>When Clients onboard via Meta's Embedded Signup flow, we receive:</p>
+  <ul>
+    <li>An authorization code (exchanged for a system user access token).</li>
+    <li>The Client's Meta Business Portfolio ID and WABA ID.</li>
+    <li>Phone number details selected during signup.</li>
+    <li>Business verification status.</li>
+  </ul>
+  <p>The Client explicitly grants these permissions during the Embedded Signup flow. No data is accessed without the Client's authorization.</p>
+
+  <h3>3.5 Usage &amp; Technical Data</h3>
+  <p>IP addresses, browser type, device information, pages visited, features used, session duration, error logs, and performance metrics.</p>
+
+  <h2>4. How We Use Information</h2>
+  <ul>
+    <li><strong>Service Delivery:</strong> Send/receive WhatsApp messages, manage templates, run campaigns, capture leads, enable Coexistence sync, and display ad analytics — all on behalf of the Client.</li>
+    <li><strong>Contact &amp; Lead Management:</strong> Manage Client contact databases, conversation inboxes, tags, lead tracking, and role-based team access.</li>
+    <li><strong>Analytics:</strong> Provide delivery reports, conversation metrics, campaign performance, and ad ROI dashboards.</li>
+    <li><strong>Platform Operations:</strong> Monitor performance, security, and reliability.</li>
+    <li><strong>Support:</strong> Respond to Client inquiries and troubleshoot issues.</li>
+    <li><strong>Compliance:</strong> Comply with applicable laws, regulations, and Meta policies.</li>
+  </ul>
+
+  <h2>5. Lawful Basis for Processing</h2>
+  <ul>
+    <li><strong>Contractual Necessity:</strong> Processing required to deliver our services.</li>
+    <li><strong>Legitimate Interest:</strong> Platform security, fraud prevention, analytics.</li>
+    <li><strong>Consent:</strong> Where explicitly provided during Embedded Signup and Coexistence activation.</li>
+    <li><strong>Legal Obligation:</strong> Where required by law.</li>
+  </ul>
+
+  <h2>6. Consent &amp; Opt-In for WhatsApp Messaging</h2>
+  <div class="warn-box">
+    <p><strong>Meta Policy Requirement:</strong> All business-initiated WhatsApp messages sent through RealConnect CRM require prior, explicit opt-in consent from end-users.</p>
+  </div>
+  <ul>
+    <li>Clients are solely responsible for obtaining, recording, and managing opt-in consent from end-users before sending any business-initiated WhatsApp messages.</li>
+    <li>Pre-checked boxes, purchased contact lists, or implied consent from other channels (SMS, email) are <strong>not</strong> valid WhatsApp opt-in.</li>
+    <li>End-users must be informed about the type and frequency of messages they will receive.</li>
+    <li>End-users must have a clear mechanism to opt out at any time. RealConnect CRM supports opt-out keyword handling (e.g., "STOP").</li>
+    <li>Clients must maintain auditable records of all opt-in consents.</li>
+  </ul>
+
+  <h2>7. Data Sharing &amp; Third Parties</h2>
+  <p>We do <strong>not</strong> sell, rent, or trade personal data. We share data only as follows:</p>
+  <ul>
+    <li><strong>Meta Platforms, Inc. / WhatsApp:</strong> As required to operate via the WhatsApp Cloud API and Meta Marketing API. Subject to: <a href="https://business.whatsapp.com/policy" target="_blank">WhatsApp Business Policy</a>, <a href="https://www.whatsapp.com/legal/meta-terms-whatsapp-business" target="_blank">Meta Terms for WhatsApp Business</a>, <a href="https://www.whatsapp.com/legal/commerce-policy" target="_blank">WhatsApp Commerce Policy</a>, <a href="https://developers.facebook.com/terms/" target="_blank">Meta Platform Terms</a>.</li>
+    <li><strong>Cloud Infrastructure:</strong> Industry-standard hosting (e.g., AWS, DigitalOcean) under data processing agreements.</li>
+    <li><strong>Payment Processors:</strong> PCI-DSS compliant processors for billing.</li>
+    <li><strong>Legal Authorities:</strong> When required by law, court order, or to protect rights and safety.</li>
+  </ul>
+
+  <h2>8. Data We Do NOT Collect or Use</h2>
+  <div class="info-box">
+    <p>To be explicitly clear for Meta's review — RealConnect CRM does <strong>NOT</strong>:</p>
+  </div>
+  <ul>
+    <li>Sell, license, or monetize user data, message content, or Meta platform data to any third party.</li>
+    <li>Use Meta data for purposes unrelated to providing the CRM service to the Client.</li>
+    <li>Access historical WhatsApp Business App chats (pre-Coexistence activation).</li>
+    <li>Store or access Facebook user passwords or authentication credentials (Embedded Signup uses OAuth 2.0 tokens).</li>
+    <li>Use <code>leads_retrieval</code> data for any purpose other than delivering leads to the Client who owns the Lead Ad form.</li>
+    <li>Publish to, post on, or modify any content on the Client's Facebook Pages.</li>
+    <li>Access or store end-user Facebook profiles, friend lists, or social graph data.</li>
+    <li>Use data to build user profiles for advertising, profiling, or selling to data brokers.</li>
+  </ul>
+
+  <h2>9. Data Storage, Security &amp; Encryption</h2>
+  <ul>
+    <li>All data in transit encrypted via TLS 1.2+ (HTTPS).</li>
+    <li>Data at rest encrypted using AES-256.</li>
+    <li>Access restricted via role-based access controls (RBAC) and multi-factor authentication (MFA).</li>
+    <li>Webhook endpoints receiving Meta data are secured and validated.</li>
+    <li>Meta access tokens are stored encrypted and never exposed in client-side code or logs.</li>
+    <li>Regular security assessments and vulnerability scanning.</li>
+    <li>Database backups encrypted and stored in geographically separate locations.</li>
+  </ul>
+
+  <h2>10. Data Retention &amp; Deletion</h2>
+  <ul>
+    <li><strong>Account Data:</strong> Retained while active, plus 90 days post-termination.</li>
+    <li><strong>Messages &amp; Conversations:</strong> Retained while account is active; Clients can delete at any time.</li>
+    <li><strong>Coexistence Echo Data:</strong> Same retention as standard messages.</li>
+    <li><strong>Lead Data:</strong> Retained as part of Client's CRM data; deleted on account termination.</li>
+    <li><strong>Ad Campaign Data:</strong> Cached for dashboard display; source of truth remains in Meta's systems.</li>
+    <li><strong>Technical Logs:</strong> Retained up to 12 months, then purged.</li>
+    <li><strong>Post-Termination:</strong> All data permanently deleted within 30 days from primary systems, 90 days from backups.</li>
+  </ul>
+  <p>Clients or end-users may also request data deletion by contacting <a href="mailto:privacy@realconnect.com">privacy@realconnect.com</a>.</p>
+
+  <h2>11. Data Subject Rights</h2>
+  <p>Under applicable laws (GDPR, CCPA, Pakistan data protection regulations), individuals may:</p>
+  <ul>
+    <li><strong>Access</strong> — Request a copy of personal data we hold.</li>
+    <li><strong>Rectification</strong> — Correct inaccurate data.</li>
+    <li><strong>Erasure</strong> — Request deletion ("right to be forgotten").</li>
+    <li><strong>Restrict Processing</strong> — Limit processing of data.</li>
+    <li><strong>Data Portability</strong> — Receive data in a structured, machine-readable format.</li>
+    <li><strong>Object</strong> — Object to processing based on legitimate interest.</li>
+    <li><strong>Withdraw Consent</strong> — Withdraw consent at any time.</li>
+  </ul>
+  <p>Contact: <a href="mailto:privacy@realconnect.com">privacy@realconnect.com</a> (response within 30 days).</p>
+  <p><strong>End-Users:</strong> If you communicated with a Client via WhatsApp, please contact that Client directly. RealConnect CRM processes end-user data as a <strong>Data Processor</strong> on behalf of the Client (Data Controller).</p>
+
+  <h2>12. Data Processor Role</h2>
+  <p>For end-user data processed via the WhatsApp Business Platform and Meta Lead Ads, RealConnect CRM acts as a <strong>Data Processor</strong>. We process data only as instructed by Clients and per our service agreement. Clients are responsible for their own lawful basis for collecting and processing end-user data.</p>
+
+  <h2>13. International Data Transfers</h2>
+  <p>Data may be transferred to and processed in countries outside your residence. We ensure appropriate safeguards including standard contractual clauses and data processing agreements.</p>
+
+  <h2>14. Cookies &amp; Tracking</h2>
+  <ul>
+    <li><strong>Essential Cookies:</strong> Session management and authentication.</li>
+    <li><strong>Analytics Cookies:</strong> Usage patterns and platform improvement.</li>
+  </ul>
+  <p>Manage via browser settings. Disabling essential cookies may impair functionality.</p>
+
+  <h2>15. Children's Privacy</h2>
+  <p>RealConnect CRM is a B2B platform not intended for use by individuals under 18. We do not knowingly collect data from minors.</p>
+
+  <h2>16. Meta Platform Compliance</h2>
+  <p>RealConnect CRM operates in full compliance with:</p>
+  <ul>
+    <li><a href="https://business.whatsapp.com/policy" target="_blank">WhatsApp Business Policy</a></li>
+    <li><a href="https://www.whatsapp.com/legal/commerce-policy" target="_blank">WhatsApp Commerce Policy</a></li>
+    <li><a href="https://www.whatsapp.com/legal/meta-terms-whatsapp-business" target="_blank">Meta Terms for WhatsApp Business</a></li>
+    <li><a href="https://www.facebook.com/legal/BM-tech-provider-terms" target="_blank">Meta Business Messaging Technology Provider Terms</a></li>
+    <li><a href="https://developers.facebook.com/terms/" target="_blank">Meta Platform Terms</a></li>
+    <li><a href="https://developers.facebook.com/devpolicy/" target="_blank">Meta Developer Policies</a></li>
+  </ul>
+
+  <h2>17. Data Deletion Callback URL</h2>
+  <p>In compliance with Meta's platform requirements, RealConnect CRM provides a <strong>data deletion callback endpoint</strong>. When a user removes RealConnect CRM from their Facebook account, Meta sends a deletion request to our callback URL. Upon receiving this request, we initiate deletion of all data associated with that user within 30 days and provide a confirmation URL and tracking code to the user.</p>
+
+  <h2>18. Changes to This Policy</h2>
+  <p>We may update this policy to reflect changes in practices, technology, legal requirements, or Meta policies. Material changes will be notified via email or in-platform notice at least 15 days before taking effect.</p>
+
+  <h2>19. Contact Us</h2>
+  <p>
+    <strong>RealConnect CRM</strong><br />
+    Website: <a href="https://bharatthanani.github.io/realconnect">https://bharatthanani.github.io/realconnect</a>
+  </p>
+
+</div>
+
+<footer>
+  &copy; 2026 RealConnect CRM. All rights reserved. &nbsp;&bull;&nbsp;
+  <a href="privacy.html">Privacy Policy</a> &nbsp;&bull;&nbsp;
+  <a href="terms.html">Terms of Service</a> &nbsp;&bull;&nbsp;
+  <a href="https://bharatthanani.github.io/realconnect">Home</a>
+</footer>
+
+</body>
+</html>
