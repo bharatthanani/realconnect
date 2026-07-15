@@ -94,6 +94,19 @@
     .footer-links { display: flex; gap: 24px; }
     .footer-links a { font-size: 13px; color: var(--text-muted); text-decoration: none; }
     .footer-links a:hover { color: var(--white); }
+    .navbar-logo-icon {
+      width: 36px;
+      height: 36px;
+      background: #25d366;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-weight: 700;
+      font-size: 14px;
+      letter-spacing: 1px;
+    }
 
     @media (max-width: 1024px) { .features-grid { grid-template-columns: repeat(2, 1fr); } .steps-grid { grid-template-columns: repeat(2, 1fr); } }
     @media (max-width: 768px) { .navbar { padding: 16px 24px; } .navbar-links { display: none; } .hero { padding: 120px 24px 60px; } .hero h1 { font-size: 32px; } .hero p { font-size: 15px; } .hero-buttons { flex-direction: column; align-items: center; } .stats { flex-wrap: wrap; gap: 30px; padding: 30px; } .features { padding: 60px 24px; } .features-grid { grid-template-columns: 1fr; } .how-it-works { padding: 60px 24px; } .steps-grid { grid-template-columns: 1fr; } .cta-section { padding: 60px 24px; } .cta-box { padding: 40px 24px; } .footer { flex-direction: column; gap: 16px; text-align: center; } }
@@ -102,7 +115,7 @@
 <body>
   <nav class="navbar">
     <a href="#" class="navbar-logo">
-      <div class="navbar-logo-icon"><i class="bi bi-whatsapp"></i></div>
+      <div class="navbar-logo-icon">RC</div>
       <span class="navbar-logo-text">Real<span>Connect</span></span>
     </a>
     <div class="navbar-links">
@@ -174,7 +187,8 @@
 
   <footer class="footer">
     <div class="footer-left">
-      <div class="footer-logo"><i class="bi bi-whatsapp"></i></div>
+      
+      <div class="navbar-logo-icon">RC</div>
       <span class="footer-text">&copy; 2026 RealConnect CRM. All rights reserved.</span>
     </div>
     <div class="footer-links">
